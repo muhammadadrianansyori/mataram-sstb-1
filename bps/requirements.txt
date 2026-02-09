@@ -5,5 +5,7 @@ folium
 geopandas
 pandas
 plotly
+torch
 openpyxl
 shapely
+
